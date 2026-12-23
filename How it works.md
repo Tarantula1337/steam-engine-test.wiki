@@ -10,7 +10,7 @@
 
 > **Status: early beta.** It runs on one setup so far. Names and notifications are in English or German, following the language of Home Assistant.
 
-## How it works
+## Integration
 
 ```
 Home Assistant                                Windows PC
