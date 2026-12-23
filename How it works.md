@@ -20,7 +20,6 @@ Home Assistant                                Windows PC
                                                   started by the agent every 30 minutes)
 ```
 
-The PC side is a small PowerShell agent. It reports the Steam library, the download state, the last input and the network traffic by MQTT discovery and takes commands (install, uninstall, shut down, restart, lock). The integration decides when to wake the PC, what to install and when to shut down.
-No Home Assistant token is stored on the PC. The messages are described in [PROTOCOL.md](PROTOCOL.md).
+The PC side is a small PowerShell agent. It reports the Steam library, the download state, the last input and the network traffic by MQTT discovery and takes commands (install, uninstall, shut down, restart, lock). The integration decides when to wake the PC, what to install and when to shut down. No Home Assistant token is stored on the PC. The messages are described in [PROTOCOL.md](../blob/master/PROTOCOL.md).
 
 Update checks and new purchases are looked up online (api.steamcmd.net, Steam Web API), so the PC stays off until there really is something to do. The update check compares the build of each game and the manifest of each installed depot, so it also finds updates that change one depot and keep the build.
