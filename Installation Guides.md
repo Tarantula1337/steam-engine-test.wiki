@@ -115,3 +115,5 @@ It removes the scheduled tasks, stops the agent, removes the agent's entities (p
 Windows autologon stays unless you turn it off: while it signs in your account, `Uninstall.cmd` warns and asks whether to turn it off too (Windows asks for administrator rights). That comes first: if autologon stays on (e.g. the Windows prompt declined), nothing is removed and the lock stays. From a folder other Windows accounts can change it cannot turn autologon off; it says so instead of asking (extract the zip again under your user profile and run `Uninstall.cmd` there). Kept, Windows signs in by itself at every start, and without the lock of Steam Engine the PC then stands open; the Windows password stays stored (encrypted by Windows). "Only allow Windows Hello sign-in", if the setup turned it off, stays off (*Settings → Accounts → Sign-in options*).
 
 Then remove the integration under *Settings → Devices & services*.
+
+[Home]

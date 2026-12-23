@@ -865,3 +865,5 @@ Everything lives in `%LOCALAPPDATA%\SteamEngine`:
 
 The logs are the first place to look when something does not work. They are UTF-8 and move to
 `<name>.log.old` at 1 MB.
+
+[[Home]]
