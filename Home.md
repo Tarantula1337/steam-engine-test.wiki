@@ -6,3 +6,5 @@ Steam Engine is a Home Assistant integration that keeps the Steam games on a Win
 [[How it works]]\
 [[Installation Guides]]\
 [[Configuring Steam Engine]]
+[[Development]]
+[[License]]
